@@ -18,7 +18,7 @@ Overly complicated, too many LEDs, box was too small. It seems to be a bit of a 
 
 A hint: the LED part has the triangle diode thing on it. The photo transistor side may have H and Y. The Y side is positive, the H side is ground. See the circuit diagram.
 
-### As far as I know, there is not previously a library for using a photo-interruptor with an Arduino, so I am writing one. It is in the repository, not tested yet.
+As far as I know, there is not previously a library for using a photo-interruptor with an Arduino, so I am writing one. It is in the repository, not tested yet.
 
 * [Sunfounder PhotoInterruptor](https://www.sunfounder.com/learn/sensor_kit_v1_for_Arduino/lesson-14-photo-interrupter-sensor-kit-v1-for-arduino.html)
 
