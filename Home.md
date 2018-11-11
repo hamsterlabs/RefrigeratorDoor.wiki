@@ -20,7 +20,7 @@ A hint: the LED part has the triangle diode thing on it. The photo transistor si
 
 ![Circuit Diagram for Photo Interrupt module](https://github.com/hamsterlabs/RefrigeratorDoor/blob/master/PhotoInterrruptorCircuit.PNG)
 
-As far as I know, there is not previously a library for using a photo-interruptor with an Arduino, so I am writing one. It is in the repository, not tested yet.
+As far as I know, there is not previously a library for using a photo-interruptor with an Arduino, so I am writing one. It is in the repository, lightly tested but it appears to work.
 
 * [What does a PhotoInterruptor Look Like?](https://www.amazon.com/Uxcell-Pieces-Interrupter-Optical-Slotted/dp/B008DG96F8/ref=sr_1_fkmr0_3?ie=UTF8&qid=1541905434&sr=8-3-fkmr0&keywords=photointerrupter+arduino)  And I prefer doing it this way.
 
